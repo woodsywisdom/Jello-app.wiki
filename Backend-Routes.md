@@ -13,8 +13,8 @@
 * DELETE api/session
 > * Log-out of your account
 
-## projects
-* GET api/projects
-> * Returns projects filtered by data and params.
-* GET api/projects/id
-> * Returns a project by that projects id
+## boards
+* GET api/boards
+> * Returns boards filtered by user Id.
+* GET api/boards/id
+> * Returns a board filtered by board Id
