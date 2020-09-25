@@ -5,7 +5,7 @@
 | email | string | not null, unique |
 | fullname | string | not null |
 | hashedpassword | string | not null |
-| boardId | integer |  |
+| boardId | integer | foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
