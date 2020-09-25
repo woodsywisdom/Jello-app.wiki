@@ -14,7 +14,9 @@
 > * Log-out of your account
 
 ## boards
-* GET api/boards/:userId
+* GET api/:userId/boards
 > * Returns boards filtered by user Id.
-* GET api/boards/:userId/:boardId
+* GET api/:userId/boards/:boardId
 > * Returns a board filtered by board Id
+* POST api/:userId/boards
+> * Create a board with a user Id attached
