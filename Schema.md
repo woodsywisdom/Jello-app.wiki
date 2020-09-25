@@ -31,6 +31,7 @@
 | id             | integer   | not null, primary key|
 | title | string | not null |
 | description | text |not null |
+| boardId | integer | not null, foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
@@ -43,6 +44,7 @@
 | id             | integer   | not null, primary key|
 | title | string | not null |
 | description | text |not null |
+| listId | integer | not null, foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
