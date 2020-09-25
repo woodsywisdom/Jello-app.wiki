@@ -24,7 +24,5 @@ the following routes will render depending on the current url path:
   * A multi-step form allowing a user to signup for an account
 * /users/:id/boards
   * a home page listing all of a user's boards
-* /users/:id
-  * a user profile page
 * /boards/:id
   * a page displaying a board and all of its associated lists
