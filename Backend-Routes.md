@@ -14,7 +14,7 @@
 > * Log-out of your account
 
 ## boards
-* GET api/boards
+* GET api/boards/:userId
 > * Returns boards filtered by user Id.
-* GET api/boards/id
+* GET api/boards/:userId/:boardId
 > * Returns a board filtered by board Id
