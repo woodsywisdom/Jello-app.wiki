@@ -22,7 +22,7 @@ the following routes will render depending on the current url path:
   * A login page, with Demo User option, as well as a Sign Up button
 * /signup
   * A multi-step form allowing a user to signup for an account
-* /users/:id/boards
+* /users/:userid/boards
   * a home page listing all of a user's boards
-* /boards/:id
+* /boards/:boardid
   * a page displaying a board and all of its associated lists
