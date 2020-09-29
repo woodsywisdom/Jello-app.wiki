@@ -5,11 +5,10 @@
 | email | string | not null, unique |
 | fullname | string | not null |
 | hashedpassword | string | not null |
-| boardId | integer | foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-* User has many Boards
+* Users have many Boards
 * Email is unique for every user
 
 # Boards
@@ -22,7 +21,7 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-* Boards has many Users
+* Boards have many Users
 * Boards has many Lists
 
 # Lists
@@ -35,7 +34,7 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-* Lists has many Cards
+* Lists have many Cards
 * List belongs to a Board
 
 # Cards
