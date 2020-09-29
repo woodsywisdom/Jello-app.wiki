@@ -8,16 +8,17 @@ The basic component structure is as follows:
           * Navbar
           * Switch
             * Routes
+              * SplashPage
               * Login
               * Signup
               * UserHome
               * Board
 
-the following routes will render depending on the current url path:
+The following routes will render depending on the current url path:
 
 * /
   * If a valid current user, redirect to /users/:id/boards
-  * If no current user, redirect to /login
+  * If no current user, show splash page
 * /login
   * A login page, with Demo User option, as well as a Sign Up button
 * /signup
